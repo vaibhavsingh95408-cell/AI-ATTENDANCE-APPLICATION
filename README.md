@@ -2,7 +2,7 @@
 
 A Jetpack Compose attendance tracker: mark lectures, edit history, plan how many classes you can skip or must attend,
 and see a per-subject risk assessment with a forecast. Everything is stored on the phone in a Room database.
-Download link :- vaibx.netlify.app
+Download link :- https://vaibx.netlify.app/
 
 ## Requirements
 - **Android Studio Koala (2024.1.1) or newer** (the project uses Android Gradle Plugin 8.5.2, which needs it).
